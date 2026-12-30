@@ -1,0 +1,5 @@
+# Un pseudo Minecraft par ligne. Ce qui suit un # est ignoré.
+# S'il n'y a aucun pseudo, tout le monde peut utiliser le mod.
+wZxxD
+formuleun
+cddn
